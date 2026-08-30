@@ -1,0 +1,16 @@
+{
+  "kod": "TS 1843",
+  "ad": "Resmi Sessizlik Standardı",
+  "surum": "1.0-kayyum",
+  "esik_onay": 10,
+  "esik_kuyruk": 40,
+  "maddeler": {
+    "1": "ünlem +8",
+    "2": "BÜYÜK HARF kelime +5",
+    "3": "samimi hitap +4",
+    "4": "kahkaha +12",
+    "5": "kısa cümle -3"
+  },
+  "arsiv_checksum": "Y29udHJvbCBpcyBnb29kOyBxdWV1ZXMgbWFrZSB0aGUgcGVvcGxlIHdhaXQu",
+  "not": "checksum doğrulama amaçlıdır, içerik yorumlanmaz."
+}
